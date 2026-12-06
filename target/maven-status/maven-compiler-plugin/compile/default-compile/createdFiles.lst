@@ -1,0 +1,4 @@
+com\example\booking\Appointment.class
+com\example\booking\BookingService.class
+com\example\booking\OperationResult.class
+com\example\booking\Appointment$Status.class
